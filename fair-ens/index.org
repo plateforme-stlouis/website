@@ -50,14 +50,19 @@
 /Willing to share a skill?  Please join us!/
 #+END_VERSE
 
-+ *November 2*: Round table
-+ *December 7*:
-+ *January 4*:
++ *December 14*: Reproducible Research and Computational Environments --
+  *WARNING: 14h30* -- salle Orchidée
++ *January 11*:
 + *February 1*:
 + *March 1*:
 + *April 5*:
 + *May 3*:
 + *June 7*:
+
+* Past 2026-2027
+
+1) *November 2*: Round table
+
 
 * Past 2025-2026
 
