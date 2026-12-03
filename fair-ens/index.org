@@ -50,9 +50,8 @@
 /Willing to share a skill?  Please join us!/
 #+END_VERSE
 
-+ *December 14*: Reproducible Research and Computational Environments --
-  *WARNING: 14h30* -- salle Orchidée
-+ *January 11*:
++ *December 14*: Reproducible Research and Computational Environments -- *WARNING: 14h30* -- salle Orchidée
++ *January 11*: Multi-omics analyses using [[https://en.wikipedia.org/wiki/Regularized_canonical_correlation_analysis][RGCCA]] method
 + *February 1*:
 + *March 1*:
 + *April 5*:
